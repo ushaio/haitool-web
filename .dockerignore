@@ -1,0 +1,14 @@
+.git
+.next
+node_modules
+.pnpm-store
+build
+dist
+coverage
+.codex
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+README.md
+tsconfig.tsbuildinfo
